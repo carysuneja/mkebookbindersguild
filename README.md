@@ -1,0 +1,3 @@
+# Milwaukee Bookbinders' Guild — planning prototype
+
+Static HTML/CSS mock-up, not a production membership system. Enable GitHub Pages from main / root in Settings > Pages. Five public navigation sections; old gallery points to member directory; shop is reserved and unlinked (not private). All event dates, artwork and member information are placeholders. Logo embedded from prior prototype. No checkout, authentication, submissions or payments. Future platform must support member-owned portfolios, two-editor approval, secure private directory, direct inquiries, automated events calendar, educational videos, applications and dues. Optional $25 annual portfolio contribution; no Guild processing of individual member sales.
